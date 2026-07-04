@@ -1,0 +1,33 @@
+# Binários e Executáveis do Go
+# Ignora arquivos compilados que o Go gera ao rodar testes ou builds locais
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Se você gerar um executável do seu CRUD, ele provavelmente terá o nome da pasta ou 'main'
+/main
+/GO-CRUD
+
+# Arquivos de Configuração e Variáveis de Ambiente (CRÍTICO para o godotenv)
+.env
+.env.[a-zA-Z0-9]*
+!.env.example
+
+# IDEs e Editores de Código
+# Ignora configurações locais do VS Code e outras ferramentas
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos de sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
